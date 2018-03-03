@@ -1,8 +1,9 @@
-# Intro  
-    Because the Game.com always has the OS loaded in memory, it offers a bunch of functions to simplify various tasks;
-    These are called System Calls.
+ Intro  
+======
+Because the Game.com always has the OS loaded in memory, it offers a bunch of functions to simplify various tasks;
+These are called System Calls.
 
-    Each system call requires a manual implementation, for example:
+Each system call requires a manual implementation, for example:
  >
      System_Call     equ     20f1h
 
