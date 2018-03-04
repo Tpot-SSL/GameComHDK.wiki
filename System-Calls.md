@@ -129,3 +129,15 @@ IOInputScan:
         br      System_Call
 --------------------------------------------------
 ```
+```
+0x57 - FBSwapPage
+FUNCTION: Switches the current, on-screen framebuffer page to render (A or B)
+INPUT: N/A
+OUTPUT:	N/A
+--------------------------------------------------
+FBSwapPage:
+        pushw   rr6
+        mov     r7,#57h
+        br      System_Call
+--------------------------------------------------
+```
