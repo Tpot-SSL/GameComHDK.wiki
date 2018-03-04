@@ -36,12 +36,16 @@ INPUT:
     r10 = Horizontal graphic offset displacement
     r11 = Vertical graphic offset displacement
     r12 = Horizontal graphic size
-    r13 = Verical graphic size
+    r13 = Vertical graphic size
     r14 = Bank #
-    r15 = Drawing behavior
-        - 0 = Completely overwrite
-        - 1 = Pixel color 0 is transparent (lightest grey)
-        - 8 = XOR mode (???)
+    r15 = Drawing behavior (Boolean flags)
+        - 0x00  = Draw Absolute / Override
+        - 0x01  = Draw with white as Transparency
+        - 0x02  = Draw to Page B
+        - 0x04  = Draw to Current Page
+        - 0x08  = Draw in XOR mode
+        - 0x40  = Draw Vertical flipped
+        - 0x80  = Draw Horizontal flipped
 OUTPUT:	N/A
 IMPLEMENTATION:
 --------------------------------------------------
@@ -126,6 +130,30 @@ OUTPUT:
 IOInputScan:
         pushw   rr6
         mov     r7,#2Fh
+        br      System_Call
+--------------------------------------------------
+```
+```
+0x54 - FBPageB
+FUNCTION: Switches to framebuffer B
+INPUT: N/A
+OUTPUT:	N/A
+--------------------------------------------------
+FBSwapPage:
+        pushw   rr6
+        mov     r7,#54h
+        br      System_Call
+--------------------------------------------------
+```
+```
+0x55 - FBPageA
+FUNCTION: Switches to framebuffer A
+INPUT: N/A
+OUTPUT:	N/A
+--------------------------------------------------
+FBSwapPage:
+        pushw   rr6
+        mov     r7,#55h
         br      System_Call
 --------------------------------------------------
 ```
