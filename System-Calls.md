@@ -1,9 +1,20 @@
  Intro  
 ======
 Because the Game.com always has the OS loaded in memory, it offers a bunch of functions to simplify various tasks;
-These are called System Calls.
+These are referred to as System Calls, and they function a lot like common C-style functions.
 
-Each system call requires a manual implementation, for example:
+Function arguments are setup by setting registers 8-15
+And registers 0-4 are set when a function has any returning values.
+
+So if we take FBFillColor for example.
+Filling the framebuffer with black is as simple as:
+```
+mov r8, #3 ; color 3 is black.
+call FBFillColor 
+```
+
+If you're not using one of the existing templates, and would rather implement system calls manually,
+Here's how you would implement them:
  >
      System_Call     equ     20f1h
 
