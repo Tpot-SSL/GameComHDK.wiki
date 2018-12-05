@@ -1,4 +1,4 @@
-W.I.P.
+(Keep in mind, this page is very much a WIP)
 
 You can find the Game.com emulator and debugger here: https://drive.google.com/file/d/1QrQG-t14t0eJX3bu9r9P440YsMuWUdJQ/view?usp=sharing
 
