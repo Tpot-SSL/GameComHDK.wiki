@@ -1,6 +1,6 @@
 W.I.P.
 
-You can find the Game.com emulator and debugger here: https://www.dropbox.com/s/2zuhwl8g27m0u4l/GameComDebugger.zip
+You can find the Game.com emulator and debugger here: https://drive.google.com/file/d/1QrQG-t14t0eJX3bu9r9P440YsMuWUdJQ/view?usp=sharing
 
 **Loading a ROM**
 
