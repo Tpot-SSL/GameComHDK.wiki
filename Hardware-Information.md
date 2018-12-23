@@ -35,7 +35,5 @@ Details: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf
  - 8-directional D-Pad
  - 4 Face buttons (A,B,C,D)
  - 3 Function buttons (Menu, Pause, Mute)
-
-
  - Serial Port {Look into specifications}
  - 2 cartridge ports (1 on Pocket Pro)
