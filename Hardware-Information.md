@@ -16,7 +16,7 @@ Details: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf
 
 **Graphics**:
  - 5 shades of grayscale, 4 on-screen (configurable by LCC [0x30] register). {5 might be possible with interrupts}
- - 200x160 resolution
+ - 200x160 Resolution
  - 2x 200x160 VRAM pages
  - Supports rectangle DMA transfer:
 
