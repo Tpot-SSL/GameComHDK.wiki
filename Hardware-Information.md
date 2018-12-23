@@ -1,4 +1,4 @@
-(This page is a W.I.P.)
+(W.I.P.)
 
 # Specifications:
 
