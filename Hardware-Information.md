@@ -1,6 +1,6 @@
 (This page is a W.I.P.)
 
-**# Specifications:**
+# Specifications:
 
 CPU:  10MHz 8/16-bit Sharp SM8521
 RAM:  1KB
