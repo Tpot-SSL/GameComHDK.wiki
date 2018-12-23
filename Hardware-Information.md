@@ -20,9 +20,13 @@ Details: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf
  - 2x 200x160 VRAM pages
  - Supports rectangle DMA transfer:
      ROM  -> VRAM
+
      VRAM -> VRAM
+
      ERAM -> VRAM
+
      VRAM -> ERAM
+
  - Software rendering possible with ERAM <-> VRAM transfer.
 
 **Audio** (Still mostly unknown): 
