@@ -30,10 +30,12 @@ Details: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf
  - 1 Noise Channel
  - 1 16-bit PCM Channel
 
-I/O:
+**I/O**:
  - 12x10 Grid Touchscreen
  - 8-directional D-Pad
  - 4 Face buttons (A,B,C,D)
  - 3 Function buttons (Menu, Pause, Mute)
+
+
  - Serial Port {Look into specifications}
  - 2 cartridge ports (1 on Pocket Pro)
