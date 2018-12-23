@@ -8,7 +8,7 @@ Details: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf
 
 **RAM**:  1KB
 
-**ROM**:  2MB max per cartridge (256k, 512k, 1MB, and 2MB variants) {4MB carts might be possible onthe Pocket Pro}
+**ROM**:  2MB Max per cart {4MB carts might be possible on the Pocket Pro}
 
 **ERAM**: 2KB (Extend-RAM)
 
