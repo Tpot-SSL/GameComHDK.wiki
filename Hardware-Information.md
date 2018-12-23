@@ -2,7 +2,8 @@
 
 # Specifications:
 
-**CPU**:  10MHz 8/16-bit Sharp SM8521 ( See more: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf )
+**CPU**:  10MHz 8/16-bit Sharp SM8521 
+Details: http://pdf.datasheetcatalog.com/datasheet/Sharp/mXuyzuq.pdf
 
 **RAM**:  1KB
 
